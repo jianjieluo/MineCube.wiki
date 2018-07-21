@@ -1,6 +1,3 @@
-# Computer Graphic‘s Technology for MineCube
-
-
 
 > 最后更新时间： 2018/07/21
 
